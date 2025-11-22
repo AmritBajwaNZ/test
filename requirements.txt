@@ -1,3 +1,9 @@
 # Required Python packages get listed here, one per line.
 
 runpod~=1.7.9
+diffusers @ git+https://github.com/huggingface/diffusers
+transformers
+accelerate
+safetensors
+Pillow
+huggingface-hub
